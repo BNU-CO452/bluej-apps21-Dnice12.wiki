@@ -68,7 +68,7 @@ https://github.com/BNU-CO452/bluej-apps21-Dnice12/blob/master/app211-enrollments
 *To be replaced by links to the students own text files*        
 
 [Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
-[Tests Stage 2]
+[Tests Stage 2]https://github.com/BNU-CO452/bluej-apps21-Dnice12/blob/master/app211-enrollments/tests/Test02.txt
 https://github.com/BNU-CO452/bluej-apps21-Dnice12/blob/master/app211-enrollments/tests/test3.png
 
 ## BlueJ UML Design
