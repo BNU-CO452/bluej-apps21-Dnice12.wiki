@@ -62,14 +62,14 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 *To be replaced by students own screen shot including the students own details*   
 
-![Enrolments Tests Stage 1]https://github.com/BNU-CO452/bluej-apps21-Dnice12/blob/master/app211-enrollments/tests/test1%20notes.txt
-https://github.com/BNU-CO452/bluej-apps21-Dnice12/blob/master/app211-enrollments/tests/test2.png
+[Enrolments Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Dnice12/blob/master/app211-enrollments/tests/test1%20notes.txt)
+![Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Dnice12/blob/master/app211-enrollments/tests/test2.png)
 
 *To be replaced by links to the students own text files*        
 
 [Tests Stage 1]https://github.com/BNU-CO452/bluej-apps21-Dnice12/blob/master/app211-enrollments/tests/test1%20notes.txt
-[Tests Stage 2]https://github.com/BNU-CO452/bluej-apps21-Dnice12/blob/master/app211-enrollments/tests/Test02.txt
-https://github.com/BNU-CO452/bluej-apps21-Dnice12/blob/master/app211-enrollments/tests/test%2004.png
+[Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Dnice12/blob/master/app211-enrollments/tests/Test02.txt)
+(https://github.com/BNU-CO452/bluej-apps21-Dnice12/blob/master/app211-enrollments/tests/test%2004.png)
 
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
