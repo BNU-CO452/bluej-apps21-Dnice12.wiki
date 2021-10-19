@@ -73,6 +73,8 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 ![Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Dnice12/blob/master/app211-enrollments/tests/test%2004.png)
 
+![Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Dnice12/blob/master/app211-enrollments/tests/test3.png)
+
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
 
